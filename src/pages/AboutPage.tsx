@@ -40,7 +40,7 @@ export const AboutPage: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
             <div className="relative aspect-[6/6] rounded-[8px] overflow-hidden bg-[#FAF9F7]">
               <img 
-                // src="src/assets/ABOUT/ppic2.jpeg" 
+                src="src/assets/ABOUT/ppic2.jpeg" 
                 alt="Founder Portrait Placeholder" 
                 className="w-full h-full object-cover"
               />
