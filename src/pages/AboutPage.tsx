@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { useShop } from '../context/ShopContext';
 import { ChevronRight, MessageCircle } from 'lucide-react';
+import visionImg from '../assets/ABOUT/vision.webp';
 
 export const AboutPage: React.FC = () => {
   const { setCurrentPage } = useShop();
@@ -183,7 +184,7 @@ export const AboutPage: React.FC = () => {
             </div>
             <div className="order-1 md:order-2 relative aspect-square rounded-[8px] overflow-hidden bg-[#FAF9F7]">
               <img 
-                src="src\assets\ABOUT\vision.webp" 
+                src={visionImg} 
                 alt="Early Design Sketches Placeholder" 
                 className="w-full h-full object-cover"
               />

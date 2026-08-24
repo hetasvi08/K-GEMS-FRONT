@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useShop } from '../context/ShopContext';
 import { Search, Heart, ShoppingBag, Menu, X, ChevronDown, Diamond } from 'lucide-react';
 import { Page } from '../types';
-import logo from '../assets/3.png';
+import logo from '../assets/3.PNG';
 
 export const Navbar: React.FC = () => {
   const { currentPage, setCurrentPage, setIsSearchOpen } = useShop();

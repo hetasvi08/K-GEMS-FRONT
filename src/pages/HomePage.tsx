@@ -3,6 +3,10 @@ import { useShop } from '../context/ShopContext';
 import { ArrowRight, ShieldCheck, Gem, Globe, ChevronDown, Star, Leaf, Award, Box, MoveRight } from 'lucide-react';
 import { ReviewSlider } from '../components/ReviewSlider';
 import { testimonialService, TestimonialData } from '../services/testimonialService';
+import storySectionImg from '../assets/HOME/StorySection.jpg';
+import goldImg from '../assets/HOME/gold.jpg';
+import silverImg from '../assets/HOME/silver.jpg';
+import diamondImg from '../assets/HOME/diamond.jpg';
 
 export const HomePage: React.FC = () => {
   const { setCurrentPage, navigateToProductDetail } = useShop();
@@ -124,7 +128,7 @@ export const HomePage: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-[repeat(auto-fit,minmax(350px,1fr))] gap-20 items-center">
             <div className="rounded-2xl overflow-hidden h-[600px] shadow-lg">
               <img
-                src="src\assets\HOME\StorySection.jpg"
+                src={storySectionImg}
                 alt="Jewelry Craftsmanship"
                 className="w-full h-full object-fit"
               />
@@ -174,7 +178,7 @@ export const HomePage: React.FC = () => {
             <div className="group cursor-pointer flex flex-col gap-6" onClick={() => setCurrentPage('gold-jewellery')}>
               <div className="relative pt-[120%] overflow-hidden bg-[#FAFAFA] rounded-2xl">
                 <img 
-                  src="src\assets\HOME\gold.jpg" 
+                  src={goldImg} 
                   alt="Gold Jewellery" 
                   className="absolute inset-0 w-full h-full object-fit transition-transform duration-700 ease-out group-hover:scale-105" 
                 />
@@ -188,7 +192,7 @@ export const HomePage: React.FC = () => {
             <div className="group cursor-pointer flex flex-col gap-6" onClick={() => setCurrentPage('silver-jewellery')}>
               <div className="relative pt-[120%] overflow-hidden bg-[#FAFAFA] rounded-2xl">
                 <img 
-                  src="src\assets\HOME\silver.jpg" 
+                  src={silverImg} 
                   alt="Silver Jewellery" 
                   className="absolute inset-0 w-full h-full object-fit transition-transform duration-700 ease-out group-hover:scale-105" 
                 />
@@ -202,7 +206,7 @@ export const HomePage: React.FC = () => {
             <div className="group cursor-pointer flex flex-col gap-6" onClick={() => setCurrentPage('diamond-jewellery')}>
               <div className="relative pt-[120%] overflow-hidden bg-[#FAFAFA] rounded-2xl">
                 <img 
-                  src="src\assets\HOME\diamond.jpg" 
+                  src={diamondImg} 
                   alt="Diamond Jewellery" 
                   className="absolute inset-0 w-full h-full object-fit transition-transform duration-700 ease-out group-hover:scale-105" 
                 />

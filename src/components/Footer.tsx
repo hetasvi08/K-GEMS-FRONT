@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useShop } from '../context/ShopContext';
 import { Diamond, ArrowRight, Instagram, Youtube, Facebook, MapPin, Phone } from 'lucide-react';
-import logo from '../assets/3.png';
+import logo from '../assets/3.PNG';
 
 export const Footer: React.FC = () => {
   const { setCurrentPage, addToast } = useShop();
