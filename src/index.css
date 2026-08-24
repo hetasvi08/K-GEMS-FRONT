@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-bg-main: #FFFFFF;
+  --color-bg-secondary: #F8F6F2;
+  --color-bg-tertiary: #E8DCCB;
+  --color-bg-card: #FFFFFF;
+  
+  --color-text-primary: #2D2D2D;
+  --color-text-secondary: #555555;
+  --color-text-muted: #888888;
+  --color-text-light: #FFFFFF;
+  
+  --color-accent-gold: #C9A46C;
+  --color-accent-gold-hover: #B8905B;
+  --color-accent-gold-light: #F9F7F2;
+  
+  --color-border-light: #EBEBEB;
+  --color-border-medium: #DCCBB8;
+  
+  --color-status-success: #3A6351;
+  --color-status-error: #9B4242;
+  
+  /* Fonts */
+  --font-heading: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  /* Shadows */
+  --shadow-sm: 0 4px 12px rgba(45, 45, 45, 0.04);
+  --shadow-md: 0 8px 24px rgba(45, 45, 45, 0.08);
+  --shadow-lg: 0 16px 40px rgba(45, 45, 45, 0.12);
+  --shadow-hover: 0 20px 45px rgba(45, 45, 45, 0.15);
+  
+  /* Layout */
+  --nav-height: 84px;
+}
+
+/* Base resets & utilities that might not be fully covered by Tailwind base if we need strict adherence */
+@layer base {
+  body {
+    @apply font-body bg-bg-main text-text-primary overflow-x-hidden min-h-screen;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-secondary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-medium);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
